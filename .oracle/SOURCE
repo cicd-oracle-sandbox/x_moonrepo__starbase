@@ -1,0 +1,4 @@
+upstream: https://github.com/moonrepo/starbase
+commit: 3c90200c6d839ec1f6a242169c32c05ba5ea0176
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
